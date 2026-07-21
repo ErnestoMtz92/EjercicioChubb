@@ -1,0 +1,193 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\GTIM\\source\\repos\\EjercicioChubb.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D1DBC997-20F5-476B-B6C2-4C4AF2F000AD}|EjercicioChubb.API\\EjercicioChubb.API.csproj|c:\\users\\gtim\\source\\repos\\ejerciciochubb.api\\ejerciciochubb.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1DBC997-20F5-476B-B6C2-4C4AF2F000AD}|EjercicioChubb.API\\EjercicioChubb.API.csproj|solutionrelative:ejerciciochubb.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1DBC997-20F5-476B-B6C2-4C4AF2F000AD}|EjercicioChubb.API\\EjercicioChubb.API.csproj|c:\\users\\gtim\\source\\repos\\ejerciciochubb.api\\ejerciciochubb.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1DBC997-20F5-476B-B6C2-4C4AF2F000AD}|EjercicioChubb.API\\EjercicioChubb.API.csproj|solutionrelative:ejerciciochubb.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1DBC997-20F5-476B-B6C2-4C4AF2F000AD}|EjercicioChubb.API\\EjercicioChubb.API.csproj|c:\\users\\gtim\\source\\repos\\ejerciciochubb.api\\ejerciciochubb.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1DBC997-20F5-476B-B6C2-4C4AF2F000AD}|EjercicioChubb.API\\EjercicioChubb.API.csproj|solutionrelative:ejerciciochubb.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1DBC997-20F5-476B-B6C2-4C4AF2F000AD}|EjercicioChubb.API\\EjercicioChubb.API.csproj|c:\\users\\gtim\\source\\repos\\ejerciciochubb.api\\ejerciciochubb.api\\dtos\\createtaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1DBC997-20F5-476B-B6C2-4C4AF2F000AD}|EjercicioChubb.API\\EjercicioChubb.API.csproj|solutionrelative:ejerciciochubb.api\\dtos\\createtaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1DBC997-20F5-476B-B6C2-4C4AF2F000AD}|EjercicioChubb.API\\EjercicioChubb.API.csproj|c:\\users\\gtim\\source\\repos\\ejerciciochubb.api\\ejerciciochubb.api\\dtos\\updatetaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1DBC997-20F5-476B-B6C2-4C4AF2F000AD}|EjercicioChubb.API\\EjercicioChubb.API.csproj|solutionrelative:ejerciciochubb.api\\dtos\\updatetaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1DBC997-20F5-476B-B6C2-4C4AF2F000AD}|EjercicioChubb.API\\EjercicioChubb.API.csproj|c:\\users\\gtim\\source\\repos\\ejerciciochubb.api\\ejerciciochubb.api\\models\\pendingtasksreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1DBC997-20F5-476B-B6C2-4C4AF2F000AD}|EjercicioChubb.API\\EjercicioChubb.API.csproj|solutionrelative:ejerciciochubb.api\\models\\pendingtasksreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1DBC997-20F5-476B-B6C2-4C4AF2F000AD}|EjercicioChubb.API\\EjercicioChubb.API.csproj|c:\\users\\gtim\\source\\repos\\ejerciciochubb.api\\ejerciciochubb.api\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1DBC997-20F5-476B-B6C2-4C4AF2F000AD}|EjercicioChubb.API\\EjercicioChubb.API.csproj|solutionrelative:ejerciciochubb.api\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1DBC997-20F5-476B-B6C2-4C4AF2F000AD}|EjercicioChubb.API\\EjercicioChubb.API.csproj|c:\\users\\gtim\\source\\repos\\ejerciciochubb.api\\ejerciciochubb.api\\models\\taskaudit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1DBC997-20F5-476B-B6C2-4C4AF2F000AD}|EjercicioChubb.API\\EjercicioChubb.API.csproj|solutionrelative:ejerciciochubb.api\\models\\taskaudit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1DBC997-20F5-476B-B6C2-4C4AF2F000AD}|EjercicioChubb.API\\EjercicioChubb.API.csproj|c:\\users\\gtim\\source\\repos\\ejerciciochubb.api\\ejerciciochubb.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1DBC997-20F5-476B-B6C2-4C4AF2F000AD}|EjercicioChubb.API\\EjercicioChubb.API.csproj|solutionrelative:ejerciciochubb.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1DBC997-20F5-476B-B6C2-4C4AF2F000AD}|EjercicioChubb.API\\EjercicioChubb.API.csproj|c:\\users\\gtim\\source\\repos\\ejerciciochubb.api\\ejerciciochubb.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D1DBC997-20F5-476B-B6C2-4C4AF2F000AD}|EjercicioChubb.API\\EjercicioChubb.API.csproj|solutionrelative:ejerciciochubb.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PendingTasksReport.cs",
+              "DocumentMoniker": "C:\\Users\\GTIM\\source\\repos\\EjercicioChubb.API\\EjercicioChubb.API\\Models\\PendingTasksReport.cs",
+              "RelativeDocumentMoniker": "EjercicioChubb.API\\Models\\PendingTasksReport.cs",
+              "ToolTip": "C:\\Users\\GTIM\\source\\repos\\EjercicioChubb.API\\EjercicioChubb.API\\Models\\PendingTasksReport.cs",
+              "RelativeToolTip": "EjercicioChubb.API\\Models\\PendingTasksReport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T01:18:05.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UpdateTaskDto.cs",
+              "DocumentMoniker": "C:\\Users\\GTIM\\source\\repos\\EjercicioChubb.API\\EjercicioChubb.API\\DTOs\\UpdateTaskDto.cs",
+              "RelativeDocumentMoniker": "EjercicioChubb.API\\DTOs\\UpdateTaskDto.cs",
+              "ToolTip": "C:\\Users\\GTIM\\source\\repos\\EjercicioChubb.API\\EjercicioChubb.API\\DTOs\\UpdateTaskDto.cs",
+              "RelativeToolTip": "EjercicioChubb.API\\DTOs\\UpdateTaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T01:09:23.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "C:\\Users\\GTIM\\source\\repos\\EjercicioChubb.API\\EjercicioChubb.API\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "EjercicioChubb.API\\Controllers\\TasksController.cs",
+              "ToolTip": "C:\\Users\\GTIM\\source\\repos\\EjercicioChubb.API\\EjercicioChubb.API\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "EjercicioChubb.API\\Controllers\\TasksController.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAmwEwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T00:13:56.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TaskAudit.cs",
+              "DocumentMoniker": "C:\\Users\\GTIM\\source\\repos\\EjercicioChubb.API\\EjercicioChubb.API\\Models\\TaskAudit.cs",
+              "RelativeDocumentMoniker": "EjercicioChubb.API\\Models\\TaskAudit.cs",
+              "ToolTip": "C:\\Users\\GTIM\\source\\repos\\EjercicioChubb.API\\EjercicioChubb.API\\Models\\TaskAudit.cs",
+              "RelativeToolTip": "EjercicioChubb.API\\Models\\TaskAudit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T00:04:20.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "C:\\Users\\GTIM\\source\\repos\\EjercicioChubb.API\\EjercicioChubb.API\\Models\\TaskItem.cs",
+              "RelativeDocumentMoniker": "EjercicioChubb.API\\Models\\TaskItem.cs",
+              "ToolTip": "C:\\Users\\GTIM\\source\\repos\\EjercicioChubb.API\\EjercicioChubb.API\\Models\\TaskItem.cs",
+              "RelativeToolTip": "EjercicioChubb.API\\Models\\TaskItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T00:03:05.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\GTIM\\source\\repos\\EjercicioChubb.API\\EjercicioChubb.API\\Models\\User.cs",
+              "RelativeDocumentMoniker": "EjercicioChubb.API\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\GTIM\\source\\repos\\EjercicioChubb.API\\EjercicioChubb.API\\Models\\User.cs",
+              "RelativeToolTip": "EjercicioChubb.API\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T00:01:28.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\GTIM\\source\\repos\\EjercicioChubb.API\\EjercicioChubb.API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "EjercicioChubb.API\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\GTIM\\source\\repos\\EjercicioChubb.API\\EjercicioChubb.API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "EjercicioChubb.API\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T23:59:46.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateTaskDto.cs",
+              "DocumentMoniker": "C:\\Users\\GTIM\\source\\repos\\EjercicioChubb.API\\EjercicioChubb.API\\DTOs\\CreateTaskDto.cs",
+              "RelativeDocumentMoniker": "EjercicioChubb.API\\DTOs\\CreateTaskDto.cs",
+              "ToolTip": "C:\\Users\\GTIM\\source\\repos\\EjercicioChubb.API\\EjercicioChubb.API\\DTOs\\CreateTaskDto.cs",
+              "RelativeToolTip": "EjercicioChubb.API\\DTOs\\CreateTaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T01:05:59.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\GTIM\\source\\repos\\EjercicioChubb.API\\EjercicioChubb.API\\Program.cs",
+              "RelativeDocumentMoniker": "EjercicioChubb.API\\Program.cs",
+              "ToolTip": "C:\\Users\\GTIM\\source\\repos\\EjercicioChubb.API\\EjercicioChubb.API\\Program.cs",
+              "RelativeToolTip": "EjercicioChubb.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T23:51:27.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\GTIM\\source\\repos\\EjercicioChubb.API\\EjercicioChubb.API\\appsettings.json",
+              "RelativeDocumentMoniker": "EjercicioChubb.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\GTIM\\source\\repos\\EjercicioChubb.API\\EjercicioChubb.API\\appsettings.json",
+              "RelativeToolTip": "EjercicioChubb.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-20T23:58:54.36Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
